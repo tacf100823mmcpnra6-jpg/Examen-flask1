@@ -1,0 +1,193 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen</title>
+    <style>
+        body{font-family:Arial;max-width:700px;margin:20px auto;padding:15px;background:#f0f8ff;}
+        .pregunta{background:white;padding:12px;margin:15px 0;border-radius:10px;}
+        button{background:#2563eb;color:white;padding:12px 20px;border:none;border-radius:8px;font-size:16px;}
+        #resultado{display:none;background:#dcfce7;padding:20px;border-radius:12px;margin-top:20px;}
+    </style>
+</head>
+<body>
+    <h1>📚 Examen</h1>
+    <form id="formExamen">
+        <h3>Parte 1: Opción múltiple A, B, C, D (10 preguntas)</h3>
+
+        <div class="pregunta">
+            <p>1. ¿Qué es Scrum?</p>
+            <label><input type="radio" name="p1" value="A"> A) Metodología ágil</label><br>
+            <label><input type="radio" name="p1" value="B"> B) Lenguaje de programación</label><br>
+            <label><input type="radio" name="p1" value="C"> C) Base de datos</label><br>
+            <label><input type="radio" name="p1" value="D"> D) Navegador web</label>
+        </div>
+
+        <div class="pregunta">
+            <p>2. ¿Qué usamos para guardar información en una aplicación?</p>
+            <label><input type="radio" name="p2" value="C"> A) Lápiz</label><br>
+            <label><input type="radio" name="p2" value="B"> B) Hoja de papel</label><br>
+            <label><input type="radio" name="p2" value="C"> C) Base de datos</label><br>
+            <label><input type="radio" name="p2" value="D"> D) Audífonos</label>
+        </div>
+
+        <div class="pregunta">
+            <p>3. ¿Qué es GitHub?</p>
+            <label><input type="radio" name="p3" value="B"> A) Red social</label><br>
+            <label><input type="radio" name="p3" value="B"> B) Plataforma para guardar y compartir código</label><br>
+            <label><input type="radio" name="p3" value="C"> C) Juego</label><br>
+            <label><input type="radio" name="p3" value="D"> D) Impresora</label>
+        </div>
+
+        <div class="pregunta">
+            <p>4. ¿Qué es un Sprint?</p>
+            <label><input type="radio" name="p4" value="D"> A) Un dulce</label><br>
+            <label><input type="radio" name="p4" value="B"> B) El nombre de una página</label><br>
+            <label><input type="radio" name="p4" value="C"> C) Un tipo de cable</label><br>
+            <label><input type="radio" name="p4" value="D"> D) Periodo de trabajo en metodologías ágiles</label>
+        </div>
+
+        <div class="pregunta">
+            <p>5. ¿Qué es Trello?</p>
+            <label><input type="radio" name="p5" value="A"> A) Herramienta para organizar tareas</label><br>
+            <label><input type="radio" name="p5" value="B"> B) Sistema operativo</label><br>
+            <label><input type="radio" name="p5" value="C"> C) Un celular</label><br>
+            <label><input type="radio" name="p5" value="D"> D) Un micrófono</label>
+        </div>
+
+        <div class="pregunta">
+            <p>6. ¿Qué significa HTML?</p>
+            <label><input type="radio" name="p6" value="C"> A) Hyper Text Make Lunch</label><br>
+            <label><input type="radio" name="p6" value="B"> B) High Text Machine Language</label><br>
+            <label><input type="radio" name="p6" value="C"> C) Hyper Text Markup Language</label><br>
+            <label><input type="radio" name="p6" value="D"> D) Happy Time Many Letters</label>
+        </div>
+
+        <div class="pregunta">
+            <p>7. ¿Qué es JavaScript?</p>
+            <label><input type="radio" name="p7" value="B"> A) Una comida</label><br>
+            <label><input type="radio" name="p7" value="B"> B) Lenguaje que da movimiento a la página web</label><br>
+            <label><input type="radio" name="p7" value="C"> C) Un color</label><br>
+            <label><input type="radio" name="p7" value="D"> D) Una silla</label>
+        </div>
+
+        <div class="pregunta">
+            <p>8. ¿Qué es Jira?</p>
+            <label><input type="radio" name="p8" value="A"> A) Herramienta para la gestión de proyectos</label><br>
+            <label><input type="radio" name="p8" value="B"> B) Un animal</label><br>
+            <label><input type="radio" name="p8" value="C"> C) Un refresco</label><br>
+            <label><input type="radio" name="p8" value="D"> D) Una ventana</label>
+        </div>
+
+        <div class="pregunta">
+            <p>9. ¿Qué son las historias de usuario?</p>
+            <label><input type="radio" name="p9" value="D"> A) Cuentos de hadas</label><br>
+            <label><input type="radio" name="p9" value="B"> B) Historias de la escuela</label><br>
+            <label><input type="radio" name="p9" value="C"> C) Canciones</label><br>
+            <label><input type="radio" name="p9" value="D"> D) Requerimientos que necesita el usuario en el proyecto</label>
+        </div>
+
+        <div class="pregunta">
+            <p>10. ¿Qué es CSS?</p>
+            <label><input type="radio" name="p10" value="C"> A) Comida Súper Sabrosa</label><br>
+            <label><input type="radio" name="p10" value="B"> B) Computadora Sin Sistema</label><br>
+            <label><input type="radio" name="p10" value="C"> C) Lenguaje para darle estilo y colores a la página</label><br>
+            <label><input type="radio" name="p10" value="D"> D) Calcetines Súper Chicos</label>
+        </div>
+
+        <h3>Parte 2: Verdadero o Falso (5 preguntas)</h3>
+
+        <div class="pregunta">
+            <p>11. El modelo entidad relación sirve para diseñar bases de datos</p>
+            <label><input type="radio" name="p11" value="V"> Verdadero</label><br>
+            <label><input type="radio" name="p11" value="F"> Falso</label>
+        </div>
+
+        <div class="pregunta">
+            <p>12. Las pruebas unitarias no sirven para encontrar errores en el código</p>
+            <label><input type="radio" name="p12" value="V"> Verdadero</label><br>
+            <label><input type="radio" name="p12" value="F"> Falso</label>
+        </div>
+
+        <div class="pregunta">
+            <p>13. PostgreSQL es un tipo de base de datos</p>
+            <label><input type="radio" name="p13" value="V"> Verdadero</label><br>
+            <label><input type="radio" name="p13" value="F"> Falso</label>
+        </div>
+
+        <div class="pregunta">
+            <p>14. En Scrum no existen reuniones diarias</p>
+            <label><input type="radio" name="p14" value="V"> Verdadero</label><br>
+            <label><input type="radio" name="p14" value="F"> Falso</label>
+        </div>
+
+        <div class="pregunta">
+            <p>15. Flask es un framework de Python para hacer páginas web</p>
+            <label><input type="radio" name="p15" value="V"> Verdadero</label><br>
+            <label><input type="radio" name="p15" value="F"> Falso</label>
+        </div>
+
+        <h3>Parte 3: Completa la oración (5 preguntas)</h3>
+
+        <div class="pregunta">
+            <p>16. __________ es la persona que usa nuestra aplicación</p>
+            <input type="text" name="p16" placeholder="Escribe la palabra">
+        </div>
+
+        <div class="pregunta">
+            <p>17. Con __________ guardamos todos los datos del proyecto</p>
+            <input type="text" name="p17" placeholder="Escribe la palabra">
+        </div>
+
+        <div class="pregunta">
+            <p>18. El __________ nos ayuda a ver los errores que tenemos en el código</p>
+            <input type="text" name="p18" placeholder="Escribe la palabra">
+        </div>
+
+        <div class="pregunta">
+            <p>19. En cada __________ cumplimos metas pequeñas del proyecto</p>
+            <input type="text" name="p19" placeholder="Escribe la palabra">
+        </div>
+
+        <div class="pregunta">
+            <p>20. __________ sirve para compartir todo el código con tu equipo</p>
+            <input type="text" name="p20" placeholder="Escribe la palabra">
+        </div>
+
+        <br>
+        <button type="submit">✅ Calificar mi examen</button>
+    </form>
+
+    <div id="resultado">
+        <h2>📋 Resultado del examen</h2>
+        <p id="malas"></p>
+        <p id="notaFinal"></p>
+    </div>
+
+    <script>
+        document.getElementById("formExamen").addEventListener("submit", function(e){
+            e.preventDefault();
+            let respuestasCorrectas = {
+                p1:"A", p2:"C", p3:"B", p4:"D", p5:"A",
+                p6:"C", p7:"B", p8:"A", p9:"D", p10:"C",
+                p11:"V", p12:"F", p13:"V", p14:"F", p15:"V",
+                p16:"usuario", p17:"basededatos", p18:"prueba", p19:"sprint", p20:"github"
+            };
+            let malas = 0;
+            let formData = new FormData(this);
+            for(let clave in respuestasCorrectas){
+                let respuestaUsuario = formData.get(clave).toString().toLowerCase().replace(/\s/g,'');
+                if(respuestaUsuario !== respuestasCorrectas[clave]){
+                    malas++;
+                }
+            }
+            let nota = 2 - (malas * 0.2);
+            if(nota < 0) nota = 0;
+            document.getElementById("malas").innerText = `Respuestas incorrectas: ${malas}`;
+            document.getElementById("notaFinal").innerText = `Calificación final: ${nota.toFixed(2)} / 2.00`;
+            document.getElementById("resultado").style.display = "block";
+        })
+    </script>
+</body>
+</html>
